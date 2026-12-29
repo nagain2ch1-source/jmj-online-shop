@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Подтвержденный экспорт (B/L и декларации) — JMJ ONLINE SHOP</title>
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="../ru/">JMJ ONLINE SHOP<span>Оптовый экспорт из Кореи</span></a>
+      <nav class="nav-links">
+        <a class="hide-m" href="../ru/#products">Каталог</a>
+        <a class="curr" href="../ru/proof.html">Экспорт (B/L)</a>
+        <a class="hide-m" href="../ru/#order">Как заказать</a>
+        <a class="hide-m" href="../ru/#faq">FAQ</a>
+        <a class="hide-m" href="../ru/#rfq">Запрос цены</a>
+        <div class="lang-switch">
+          <a class="lang-btn " href="../en/proof.html">EN</a>
+          <a class="lang-btn active" href="../ru/proof.html">RU</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <section class="hero" style="padding:36px 20px;">
+    <div style="max-width:1160px;margin:0 auto;">
+      <a href="../ru/" style="color:#93c5fd;font-size:0.88rem;font-weight:700;display:inline-block;margin-bottom:10px;">← Вернуться на главную</a>
+      <h1 style="font-size:2rem;margin-bottom:10px;">Подтверждение реального экспорта</h1>
+      <p style="max-width:780px;margin-bottom:0;">Крупные копии официальных экспортных деклараций таможни Кореи (UNIPASS) и морских коносаментов KTL компании JMJ ONLINE SHOP. Нажмите на документ для увеличения. Личные данные покупателей скрыты.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="proof-grid-lg"><div class="proof-card-lg"><img src="../assets/proof/decl_inv26029.jpg" alt="INV26029 · 7,162,000 KRW ($5,369) · 24 кор." onclick="openLB(this.src)"><div class="proof-card-info"><span class="proof-badge">Экспортная декларация · Ноябрь 2026</span><h3>INV26029 · 7,162,000 KRW ($5,369) · 24 кор.</h3><p>Назначение: Камбоджа (KH) · Порт: Пусан (KRPUS) · Товары: Kissera и Farmstay. Официальная печать таможни Пусана.</p></div></div><div class="proof-card-lg"><img src="../assets/proof/bl_inv26029.jpg" alt="KTL Korea Trans Line · Пусан → Сиануквиль" onclick="openLB(this.src)"><div class="proof-card-info"><span class="proof-badge">Коносамент B/L (SURRENDERED) · Дек. 2026</span><h3>KTL Korea Trans Line · Пусан → Сиануквиль</h3><p>Отправитель: JMJ ONLINE SHOP · 24 кор. / 280.0 кг / 1.208 м³ · Погрузка на борт 02.12.2026.</p></div></div><div class="proof-card-lg"><img src="../assets/proof/decl_inv26028.jpg" alt="INV26028 · 15,960,000 KRW · 5,700 шт." onclick="openLB(this.src)"><div class="proof-card-info"><span class="proof-badge">Экспортная декларация · Ноябрь 2026</span><h3>INV26028 · 15,960,000 KRW · 5,700 шт.</h3><p>Крупная оптовая отгрузка: Farmstay N9+ Hydro Peptide UV Shield Sun Block Cream (57 коробок).</p></div></div><div class="proof-card-lg"><img src="../assets/proof/decl_inv26024.jpg" alt="INV26024 · 37,070,000 KRW · Крупный сборный заказ" onclick="openLB(this.src)"><div class="proof-card-info"><span class="proof-badge">Экспортная декларация · Сентябрь 2026</span><h3>INV26024 · 37,070,000 KRW · Крупный сборный заказ</h3><p>Сборная отгрузка: Farmstay, эссенция 3W Clinic Collagen, Pascucci и тональный крем Anjo.</p></div></div></div>
+  </section>
+
+  <div class="lightbox" id="lb" onclick="closeLB()">
+    <button class="lb-close" onclick="closeLB()">×</button>
+    <img id="lbImg" src="" alt="Full Size Document">
+  </div>
+  <footer>JMJ ONLINE SHOP · Republic of Korea · Reg. No. 197-68-00454 · All buyer personal details redacted for privacy.</footer>
+  <script>
+    function openLB(src) { document.getElementById('lbImg').src = src; document.getElementById('lb').classList.add('open'); }
+    function closeLB() { document.getElementById('lb').classList.remove('open'); }
+  </script>
+</body>
+</html>
