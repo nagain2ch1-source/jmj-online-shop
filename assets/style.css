@@ -145,3 +145,28 @@ footer { text-align: center; padding: 28px 20px; color: var(--muted); font-size:
   .nav-links .hide-m { display: none; }
   .hero h1 { font-size: 1.8rem; }
 }
+
+/* Warehouse Pallet Gallery */
+.wh-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 18px; }
+.wh-card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; overflow: hidden; box-shadow: 0 3px 12px rgba(15,34,64,0.06); }
+.wh-card img { width: 100%; height: 210px; object-fit: cover; display: block; cursor: zoom-in; }
+.wh-cap { padding: 10px 12px; font-size: 0.8rem; color: var(--muted); font-weight: 600; }
+
+/* Full Archive Proof Rows */
+.ship-list { display: grid; gap: 24px; }
+.ship-row { background: var(--card); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; box-shadow: 0 4px 16px rgba(15,34,64,0.05); }
+.ship-head { background: var(--navy); color: #fff; padding: 12px 18px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; }
+.ship-head-left { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.ship-inv { font-weight: 800; font-size: 1.02rem; }
+.ship-pill { background: rgba(255,255,255,0.16); padding: 3px 9px; border-radius: 99px; font-size: 0.76rem; font-weight: 600; }
+.ship-pill.au { background: #2563eb; }
+.ship-docs { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; padding: 16px; }
+.doc-box { border: 1px solid var(--border); border-radius: 8px; overflow: hidden; background: #f8fafc; }
+.doc-box-lbl { background: #eef2f6; color: var(--navy); font-size: 0.78rem; font-weight: 800; padding: 7px 12px; border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; }
+.doc-box img { width: 100%; height: auto; display: block; cursor: zoom-in; }
+.doc-empty { padding: 36px 16px; text-align: center; color: var(--muted); font-size: 0.85rem; }
+
+@media (max-width: 960px) {
+  .wh-grid { grid-template-columns: repeat(2, 1fr); }
+  .ship-docs { grid-template-columns: 1fr; }
+}
